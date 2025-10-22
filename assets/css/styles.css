@@ -1,0 +1,31 @@
+/* styles.css - City Events Guide (student project) */
+:root{
+  --bg:#f8f9fa;--card:#ffffff;--text:#0f172a;--primary:#1d4ed8;
+}
+html,body{height:100%}
+body{
+  margin:0;font-family:Inter, system-ui, -apple-system, "Cairo", "Segoe UI", Roboto, Arial, sans-serif;
+  background:var(--bg);color:var(--text);
+}
+a{color:var(--primary)}
+.navbar-brand{font-weight:700}
+.category-chip{display:inline-block;background:#eef2ff;color:#1d4ed8;padding:6px 10px;border-radius:999px;font-size:.9rem}
+.event-card img{object-fit:cover;height:180px}
+.gallery img{height:120px;object-fit:cover}
+.footer a{text-decoration:none}
+
+/* layout helpers */
+.container{max-width:1100px;margin:0 auto;padding:0 16px}
+
+/* dark theme */
+html.theme-dark{--bg:#0b1220;--card:#081026;--text:#e6eef8;--primary:#60a5fa}
+html.theme-dark body{background:var(--bg);color:var(--text)}
+html.theme-dark .bg-light{background:#081020 !important;color:var(--text)}
+html.theme-dark .card{background:var(--card);color:var(--text);border-color:#243244}
+html.theme-dark .form-control,.theme-dark .form-select{background:#081026;color:var(--text);border-color:#243244}
+
+/* scroll-to-top */
+.scroll-top{position:fixed;right:16px;bottom:16px;display:none;z-index:1040;border-radius:50%;width:44px;height:44px}
+
+/* small responsive tweaks */
+@media(min-width:768px){.gallery img{height:140px}}

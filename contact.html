@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-i18n="contact">Contact — City Events</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="assets/css/styles.css" rel="stylesheet">
+</head>
+<body>
+<header>
+<nav class="navbar navbar-expand-lg bg-light border-bottom">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">🏙️ <span data-i18n="siteTitle">City Events</span></a>
+    <div class="d-flex align-items-center gap-2">
+      <button id="themeToggle" class="btn btn-outline-secondary btn-sm">🌙</button>
+      <button id="langToggle" class="btn btn-outline-secondary btn-sm">AR</button>
+    </div>
+  </div>
+</nav>
+</header>
+
+<main class="py-4">
+  <section class="container" style="max-width:760px;">
+    <h1 class="h3 mb-3" data-i18n="contactUs">Contact Us</h1>
+    <div id="contactAlert" class="mb-3"></div>
+    <form id="contactForm" novalidate>
+      <div class="mb-3">
+        <label for="name" class="form-label" data-i18n="name">Name</label>
+        <input type="text" class="form-control" id="name" placeholder="">
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label" data-i18n="email">Email</label>
+        <input type="email" class="form-control" id="email" placeholder="">
+      </div>
+      <div class="mb-3">
+        <label for="message" class="form-label" data-i18n="message">Message</label>
+        <textarea class="form-control" id="message" rows="5"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary" data-i18n="send">Send</button>
+    </form>
+
+    <hr class="my-4">
+    <div>
+      <h2 class="h5">Alternative contacts</h2>
+      <ul>
+        <li>Email: hello@cityevents.example</li>
+        <li>Instagram: <a href="#">@cityevents</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="bg-dark text-light py-4 mt-auto">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-start gap-3">
+    <div><div class="fw-bold">🏙️ <span data-i18n="siteTitle">City Events</span></div><small>Discover culture, sports, music, and family activities around your city.</small></div>
+    <div><div class="small">Contact: hello@cityevents.example</div><div class="small">© <span id="year"></span> City Events Guide</div></div>
+  </div>
+</footer>
+
+<button id="scrollTop" class="btn btn-primary scroll-top" title="Top">↑</button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
